@@ -1,0 +1,32 @@
+body {
+
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    margin: 20px;
+
+}
+
+.avatar {
+    border-radius: 100px;
+    width: 150px;
+    margin: 10px;
+}
+.card {
+
+    width: 400px;
+    margin: 0 auto;
+    padding: 20px;
+    display: flex;
+    justify-content: space-around;
+    text-align: center;
+    background: #00f5d4;
+    color: #2b2839;
+    border-bottom: 6px solid #00bbf9;
+    border-radius: 10px;
+    box-shadow: 5px 2px 10px #00bbf9;
+    transition: width 2s, height 4s;
+}
+
+.card:hover {
+
+    width: 450px;
+}
